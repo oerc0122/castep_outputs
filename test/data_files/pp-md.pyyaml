@@ -22,12 +22,9 @@
       com_constrained: true
       num_cell_constraints: 6
       num_ionic_constraints: 3
-    energies: !!python/object/apply:collections.defaultdict
-      args:
-      - *id001
-      dictitems:
-        final_energy:
-        - -9.151337939619e-06
+    energies:
+      final_energy: !!python/tuple
+      - -9.151337939619e-06
     finalisation_time: 0.0
     forces: !!python/object/apply:collections.defaultdict
       args:

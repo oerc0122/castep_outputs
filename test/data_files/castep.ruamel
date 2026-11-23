@@ -1,8 +1,4 @@
-- build_info: {comms: Open MPI v4.1.4, compiler: 'GNU Fortran 12.2.1; Optimisation:
-      FAST', fft_lib: fftw3 version fftw-3.3.10-sse2-avx, fundamental_constants_values: CODATA
-      2018, mathlibs: blas (LAPACK version 3.11.0), summary: 'Compiled for GNU 12.2.1
-      on 14-04-2023 15:14:41 from code version 2c6c6d262 update-jenkins Fri Apr 14
-      15:13:22 2023 +0100'}
+- build_info: {comms: Open MPI v4.1.4, compiler: 'GNU Fortran 12.2.1; Optimisation: FAST', fft_lib: fftw3 version fftw-3.3.10-sse2-avx, fundamental_constants_values: CODATA 2018, mathlibs: blas (LAPACK version 3.11.0), summary: Compiled for GNU 12.2.1 on 14-04-2023 15:14:41 from code version 2c6c6d262 update-jenkins Fri Apr 14 15:13:22 2023 +0100}
   constraints:
     cell_constraints: [1, 2, 3, 4, 5, 6]
     com_constrained: true
@@ -23,87 +19,47 @@
     - [0.0, 0.0, 0.995040828]
     volume: 251.777492
   initial_positions:
-    ? !!python/tuple [Mn, 1]
-    : [0.061, 0.061, 0.061]
-    ? !!python/tuple [Mn, 2]
-    : [0.811, 0.311, 0.189]
-    ? !!python/tuple [Mn, 3]
-    : [0.939, 0.561, 0.439]
-    ? !!python/tuple [Mn, 4]
-    : [0.439, 0.939, 0.561]
-    ? !!python/tuple [Mn, 5]
-    : [0.561, 0.439, 0.939]
-    ? !!python/tuple [Mn, 6]
-    : [0.311, 0.189, 0.811]
-    ? !!python/tuple [Mn, 7]
-    : [0.689, 0.689, 0.689]
-    ? !!python/tuple [Mn, 8]
-    : [0.189, 0.811, 0.311]
-    ? !!python/tuple [Mn, 9]
-    : [0.125, 0.206, 0.456]
-    ? !!python/tuple [Mn, 10]
-    : [0.875, 0.706, 0.044]
-    ? !!python/tuple [Mn, 11]
-    : [0.544, 0.625, 0.294]
-    ? !!python/tuple [Mn, 12]
-    : [0.294, 0.544, 0.625]
-    ? !!python/tuple [Mn, 13]
-    : [0.456, 0.125, 0.206]
-    ? !!python/tuple [Mn, 14]
-    : [0.206, 0.456, 0.125]
-    ? !!python/tuple [Mn, 15]
-    : [0.625, 0.294, 0.544]
-    ? !!python/tuple [Mn, 16]
-    : [0.794, 0.956, 0.375]
-    ? !!python/tuple [Mn, 17]
-    : [0.375, 0.794, 0.956]
-    ? !!python/tuple [Mn, 18]
-    : [0.044, 0.875, 0.706]
-    ? !!python/tuple [Mn, 19]
-    : [0.956, 0.375, 0.794]
-    ? !!python/tuple [Mn, 20]
-    : [0.706, 0.044, 0.875]
+    !!python/tuple [Mn, 1]: [0.061, 0.061, 0.061]
+    !!python/tuple [Mn, 2]: [0.811, 0.311, 0.189]
+    !!python/tuple [Mn, 3]: [0.939, 0.561, 0.439]
+    !!python/tuple [Mn, 4]: [0.439, 0.939, 0.561]
+    !!python/tuple [Mn, 5]: [0.561, 0.439, 0.939]
+    !!python/tuple [Mn, 6]: [0.311, 0.189, 0.811]
+    !!python/tuple [Mn, 7]: [0.689, 0.689, 0.689]
+    !!python/tuple [Mn, 8]: [0.189, 0.811, 0.311]
+    !!python/tuple [Mn, 9]: [0.125, 0.206, 0.456]
+    !!python/tuple [Mn, 10]: [0.875, 0.706, 0.044]
+    !!python/tuple [Mn, 11]: [0.544, 0.625, 0.294]
+    !!python/tuple [Mn, 12]: [0.294, 0.544, 0.625]
+    !!python/tuple [Mn, 13]: [0.456, 0.125, 0.206]
+    !!python/tuple [Mn, 14]: [0.206, 0.456, 0.125]
+    !!python/tuple [Mn, 15]: [0.625, 0.294, 0.544]
+    !!python/tuple [Mn, 16]: [0.794, 0.956, 0.375]
+    !!python/tuple [Mn, 17]: [0.375, 0.794, 0.956]
+    !!python/tuple [Mn, 18]: [0.044, 0.875, 0.706]
+    !!python/tuple [Mn, 19]: [0.956, 0.375, 0.794]
+    !!python/tuple [Mn, 20]: [0.706, 0.044, 0.875]
   initial_spins:
-    ? !!python/tuple [Mn, 1]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 2]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 3]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 4]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 5]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 6]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 7]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 8]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 9]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 10]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 11]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 12]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 13]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 14]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 15]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 16]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 17]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 18]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 19]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 20]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 1]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 2]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 3]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 4]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 5]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 6]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 7]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 8]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 9]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 10]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 11]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 12]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 13]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 14]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 15]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 16]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 17]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 18]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 19]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 20]: {fix: false, magmom: 2.5, spin: 0.166667}
   k-points:
     kpoint_mp_grid: [4, 4, 4]
     kpoint_mp_offset: [0.0, 0.0, 0.0]
@@ -138,24 +94,10 @@
       smearing scheme: Gaussian
       smearing width: [0.2, eV]
       total energy / atom convergence tol.: [0.001, eV]
-    exchange-correlation: {DFT+D Semi-empirical dispersion correction: off, relativistic treatment: Koelling-Harmon,
-      using functional: Local Density Approximation}
-    general: {Hirshfeld analysis: off, checkpoint writing: both castep_bin and check
-        files, data distribution: optimal for this architecture, deltaSCF calculation: off,
-      density difference calculation: off, electron localisation func (ELF) calculation: off,
-      memory usage estimate: on, molecular orbital projected DOS: off, optimization strategy: maximize
-        speed(+++), output verbosity: normal (1), polarisation (Berry phase) analysis: off,
-      random number generator seed: 115718445, stress calculation: off, timing information: on,
-      type of calculation: single point energy, wavefunctions paging: none, write BibTeX reference list: off,
-      write OTFG pseudopotential files: on, write bands file: on, write checkpoint data to: beta-mn.check,
-      write electrostatic potential file: on, write extra output files: on, write final density to formatted file: off,
-      write final potential to formatted file: off}
-    output_units: {IR intensity: (D/A)**2/amu, charge: e, dipole: D, efield: eV/A/e,
-      efield chi2: pm/V, energy: eV, entropy: J/mol/K, force: eV/A, force constant: eV/A**2,
-      frequency: cm-1, inv_length: 1/A, length: A, mass: amu, pressure: GPa, spin: hbar/2,
-      time: ps, velocity: A/ps, volume: A**3}
-    pseudopotential: {<beta|phi> representation: reciprocal space, pseudopotential representation: reciprocal
-        space, spin-orbit coupling: on}
+    exchange-correlation: {DFT+D Semi-empirical dispersion correction: off, relativistic treatment: Koelling-Harmon, using functional: Local Density Approximation}
+    general: {Hirshfeld analysis: off, checkpoint writing: both castep_bin and check files, data distribution: optimal for this architecture, deltaSCF calculation: off, density difference calculation: off, electron localisation func (ELF) calculation: off, memory usage estimate: on, molecular orbital projected DOS: off, optimization strategy: maximize speed(+++), output verbosity: normal (1), polarisation (Berry phase) analysis: off, random number generator seed: 115718445, stress calculation: off, timing information: on, type of calculation: single point energy, wavefunctions paging: none, write BibTeX reference list: off, write OTFG pseudopotential files: on, write bands file: on, write checkpoint data to: beta-mn.check, write electrostatic potential file: on, write extra output files: on, write final density to formatted file: off, write final potential to formatted file: off}
+    output_units: {IR intensity: (D/A)**2/amu, charge: e, dipole: D, efield: eV/A/e, efield chi2: pm/V, energy: eV, entropy: J/mol/K, force: eV/A, force constant: eV/A**2, frequency: cm-1, inv_length: 1/A, length: A, mass: amu, pressure: GPa, spin: hbar/2, time: ps, velocity: A/ps, volume: A**3}
+    pseudopotential: {<beta|phi> representation: reciprocal space, pseudopotential representation: reciprocal space, spin-orbit coupling: on}
   pspot_detail:
   - augmentation_charge_rinner: [0.6]
     element: Mn
@@ -228,13 +170,8 @@
   - [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
   time_started: Tue, 30 May 2023 11:57:18 +0100
   title: ''
-  warning: ['Warning in parameters_read: presetting of magnetic moments on atoms cannot
-      be guaranteed when metals_method /= density mixing']
-- build_info: {comms: Open MPI v4.1.4, compiler: 'GNU Fortran 12.2.1; Optimisation:
-      FAST', fft_lib: fftw3 version fftw-3.3.10-sse2-avx, fundamental_constants_values: CODATA
-      2018, mathlibs: blas (LAPACK version 3.11.0), summary: 'Compiled for GNU 12.2.1
-      on 14-04-2023 15:14:41 from code version 2c6c6d262 update-jenkins Fri Apr 14
-      15:13:22 2023 +0100'}
+  warning: ['Warning in parameters_read: presetting of magnetic moments on atoms cannot be guaranteed when metals_method /= density mixing']
+- build_info: {comms: Open MPI v4.1.4, compiler: 'GNU Fortran 12.2.1; Optimisation: FAST', fft_lib: fftw3 version fftw-3.3.10-sse2-avx, fundamental_constants_values: CODATA 2018, mathlibs: blas (LAPACK version 3.11.0), summary: Compiled for GNU 12.2.1 on 14-04-2023 15:14:41 from code version 2c6c6d262 update-jenkins Fri Apr 14 15:13:22 2023 +0100}
   constraints:
     cell_constraints: [1, 2, 3, 4, 5, 6]
     com_constrained: true
@@ -255,87 +192,47 @@
     - [0.0, 0.0, 0.995040828]
     volume: 251.777492
   initial_positions:
-    ? !!python/tuple [Mn, 1]
-    : [0.061, 0.061, 0.061]
-    ? !!python/tuple [Mn, 2]
-    : [0.811, 0.311, 0.189]
-    ? !!python/tuple [Mn, 3]
-    : [0.939, 0.561, 0.439]
-    ? !!python/tuple [Mn, 4]
-    : [0.439, 0.939, 0.561]
-    ? !!python/tuple [Mn, 5]
-    : [0.561, 0.439, 0.939]
-    ? !!python/tuple [Mn, 6]
-    : [0.311, 0.189, 0.811]
-    ? !!python/tuple [Mn, 7]
-    : [0.689, 0.689, 0.689]
-    ? !!python/tuple [Mn, 8]
-    : [0.189, 0.811, 0.311]
-    ? !!python/tuple [Mn, 9]
-    : [0.125, 0.206, 0.456]
-    ? !!python/tuple [Mn, 10]
-    : [0.875, 0.706, 0.044]
-    ? !!python/tuple [Mn, 11]
-    : [0.544, 0.625, 0.294]
-    ? !!python/tuple [Mn, 12]
-    : [0.294, 0.544, 0.625]
-    ? !!python/tuple [Mn, 13]
-    : [0.456, 0.125, 0.206]
-    ? !!python/tuple [Mn, 14]
-    : [0.206, 0.456, 0.125]
-    ? !!python/tuple [Mn, 15]
-    : [0.625, 0.294, 0.544]
-    ? !!python/tuple [Mn, 16]
-    : [0.794, 0.956, 0.375]
-    ? !!python/tuple [Mn, 17]
-    : [0.375, 0.794, 0.956]
-    ? !!python/tuple [Mn, 18]
-    : [0.044, 0.875, 0.706]
-    ? !!python/tuple [Mn, 19]
-    : [0.956, 0.375, 0.794]
-    ? !!python/tuple [Mn, 20]
-    : [0.706, 0.044, 0.875]
+    !!python/tuple [Mn, 1]: [0.061, 0.061, 0.061]
+    !!python/tuple [Mn, 2]: [0.811, 0.311, 0.189]
+    !!python/tuple [Mn, 3]: [0.939, 0.561, 0.439]
+    !!python/tuple [Mn, 4]: [0.439, 0.939, 0.561]
+    !!python/tuple [Mn, 5]: [0.561, 0.439, 0.939]
+    !!python/tuple [Mn, 6]: [0.311, 0.189, 0.811]
+    !!python/tuple [Mn, 7]: [0.689, 0.689, 0.689]
+    !!python/tuple [Mn, 8]: [0.189, 0.811, 0.311]
+    !!python/tuple [Mn, 9]: [0.125, 0.206, 0.456]
+    !!python/tuple [Mn, 10]: [0.875, 0.706, 0.044]
+    !!python/tuple [Mn, 11]: [0.544, 0.625, 0.294]
+    !!python/tuple [Mn, 12]: [0.294, 0.544, 0.625]
+    !!python/tuple [Mn, 13]: [0.456, 0.125, 0.206]
+    !!python/tuple [Mn, 14]: [0.206, 0.456, 0.125]
+    !!python/tuple [Mn, 15]: [0.625, 0.294, 0.544]
+    !!python/tuple [Mn, 16]: [0.794, 0.956, 0.375]
+    !!python/tuple [Mn, 17]: [0.375, 0.794, 0.956]
+    !!python/tuple [Mn, 18]: [0.044, 0.875, 0.706]
+    !!python/tuple [Mn, 19]: [0.956, 0.375, 0.794]
+    !!python/tuple [Mn, 20]: [0.706, 0.044, 0.875]
   initial_spins:
-    ? !!python/tuple [Mn, 1]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 2]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 3]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 4]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 5]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 6]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 7]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 8]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 9]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 10]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 11]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 12]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 13]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 14]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 15]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 16]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 17]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 18]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 19]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
-    ? !!python/tuple [Mn, 20]
-    : {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 1]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 2]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 3]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 4]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 5]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 6]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 7]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 8]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 9]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 10]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 11]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 12]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 13]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 14]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 15]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 16]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 17]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 18]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 19]: {fix: false, magmom: 2.5, spin: 0.166667}
+    !!python/tuple [Mn, 20]: {fix: false, magmom: 2.5, spin: 0.166667}
   k-points:
     kpoint_mp_grid: [4, 4, 4]
     kpoint_mp_offset: [0.0, 0.0, 0.0]
@@ -376,24 +273,10 @@
       smearing scheme: Gaussian
       smearing width: [0.2, eV]
       total energy / atom convergence tol.: [0.001, eV]
-    exchange-correlation: {DFT+D Semi-empirical dispersion correction: off, relativistic treatment: Koelling-Harmon,
-      using functional: Local Density Approximation}
-    general: {Hirshfeld analysis: off, checkpoint writing: both castep_bin and check
-        files, data distribution: optimal for this architecture, deltaSCF calculation: off,
-      density difference calculation: off, electron localisation func (ELF) calculation: off,
-      memory usage estimate: on, molecular orbital projected DOS: off, optimization strategy: maximize
-        speed(+++), output verbosity: normal (1), polarisation (Berry phase) analysis: off,
-      random number generator seed: 194517207, stress calculation: off, timing information: on,
-      type of calculation: single point energy, wavefunctions paging: none, write BibTeX reference list: off,
-      write OTFG pseudopotential files: on, write bands file: on, write checkpoint data to: beta-mn.check,
-      write electrostatic potential file: on, write extra output files: on, write final density to formatted file: off,
-      write final potential to formatted file: off}
-    output_units: {IR intensity: (D/A)**2/amu, charge: e, dipole: D, efield: eV/A/e,
-      efield chi2: pm/V, energy: eV, entropy: J/mol/K, force: eV/A, force constant: eV/A**2,
-      frequency: cm-1, inv_length: 1/A, length: A, mass: amu, pressure: GPa, spin: hbar/2,
-      time: ps, velocity: A/ps, volume: A**3}
-    pseudopotential: {<beta|phi> representation: reciprocal space, pseudopotential representation: reciprocal
-        space, spin-orbit coupling: on}
+    exchange-correlation: {DFT+D Semi-empirical dispersion correction: off, relativistic treatment: Koelling-Harmon, using functional: Local Density Approximation}
+    general: {Hirshfeld analysis: off, checkpoint writing: both castep_bin and check files, data distribution: optimal for this architecture, deltaSCF calculation: off, density difference calculation: off, electron localisation func (ELF) calculation: off, memory usage estimate: on, molecular orbital projected DOS: off, optimization strategy: maximize speed(+++), output verbosity: normal (1), polarisation (Berry phase) analysis: off, random number generator seed: 194517207, stress calculation: off, timing information: on, type of calculation: single point energy, wavefunctions paging: none, write BibTeX reference list: off, write OTFG pseudopotential files: on, write bands file: on, write checkpoint data to: beta-mn.check, write electrostatic potential file: on, write extra output files: on, write final density to formatted file: off, write final potential to formatted file: off}
+    output_units: {IR intensity: (D/A)**2/amu, charge: e, dipole: D, efield: eV/A/e, efield chi2: pm/V, energy: eV, entropy: J/mol/K, force: eV/A, force constant: eV/A**2, frequency: cm-1, inv_length: 1/A, length: A, mass: amu, pressure: GPa, spin: hbar/2, time: ps, velocity: A/ps, volume: A**3}
+    pseudopotential: {<beta|phi> representation: reciprocal space, pseudopotential representation: reciprocal space, spin-orbit coupling: on}
   pspot_detail:
   - augmentation_charge_rinner: [0.6]
     element: Mn
