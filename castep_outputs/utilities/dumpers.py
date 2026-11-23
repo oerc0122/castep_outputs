@@ -48,6 +48,7 @@ def ruamel_dumper(data: Any, file: TextIO) -> None:
         File to dump to.
     """
     yaml_eng = ruamel.YAML(typ="unsafe")
+    yaml_eng.width = 1e6
     yaml_eng.dump(data, file)
 
 
