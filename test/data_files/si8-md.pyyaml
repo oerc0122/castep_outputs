@@ -166,16 +166,13 @@
       - 6
       com_constrained: false
       num_cell_constraints: 0
-    energies: !!python/object/apply:collections.defaultdict
-      args:
-      - *id001
-      dictitems:
-        est_0K:
-        - -855.4608365051
-        final_energy:
-        - -855.4591072479
-        free_energy:
-        - -855.4625657623
+    energies:
+      est_0K: !!python/tuple
+      - -855.4608365051
+      final_energy: !!python/tuple
+      - -855.4591072479
+      free_energy: !!python/tuple
+      - -855.4625657623
     finalisation_time: 0.01
     forces: !!python/object/apply:collections.defaultdict
       args:
@@ -472,16 +469,13 @@
       args:
       - *id001
       dictitems:
-        energies: !!python/object/apply:collections.defaultdict
-          args:
-          - *id001
-          dictitems:
-            est_0K:
-            - -855.4598047728
-            final_energy:
-            - -855.4580817435
-            free_energy:
-            - -855.4615278021
+        energies:
+          est_0K: !!python/tuple
+          - -855.4598047728
+          final_energy: !!python/tuple
+          - -855.4580817435
+          free_energy: !!python/tuple
+          - -855.4615278021
         forces: !!python/object/apply:collections.defaultdict
           args:
           - *id001
@@ -610,16 +604,13 @@
       args:
       - *id001
       dictitems:
-        energies: !!python/object/apply:collections.defaultdict
-          args:
-          - *id001
-          dictitems:
-            est_0K:
-            - -855.4642379895
-            final_energy:
-            - -855.4625931309
-            free_energy:
-            - -855.4658828481
+        energies:
+          est_0K: !!python/tuple
+          - -855.4642379895
+          final_energy: !!python/tuple
+          - -855.4625931309
+          free_energy: !!python/tuple
+          - -855.4658828481
         forces: !!python/object/apply:collections.defaultdict
           args:
           - *id001

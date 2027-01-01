@@ -61,7 +61,7 @@ def gen_data(
             # Delete existing
             pth = Path(f"{name}.{fmt}")
             pth.unlink(missing_ok=True)
-            parse_all(output=str(pth), out_format=fmt, **{typ: [Path(f"{in_name}.{typ}")]})
+            parse_all(output=str(pth), out_format=fmt, **{typ: [Path(f"{in_name}.{typ}")]}, always_dict=False)
 
 
 if __name__ == "__main__":
