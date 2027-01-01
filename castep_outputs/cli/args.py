@@ -1,4 +1,5 @@
 """Module containing argument parser and processing."""
+
 from __future__ import annotations
 
 import argparse
@@ -29,43 +30,78 @@ def get_parser() -> argparse.ArgumentParser:
         description=f"""\
         Attempts to find all files for seedname, filtered by `inc` args (default: all).
         Explicit files can be passed using longname arguments.
-        castep_outputs can parse most castep outputs including: {', '.join(ALL_FORMATS)}""",
+        castep_outputs can parse most castep outputs including: {", ".join(ALL_FORMATS)}""",
     )
 
     arg_parser.add_argument("seedname", nargs=argparse.REMAINDER, help="Seed name for data")
     arg_parser.add_argument("-V", "--version", action="version", version=f"%(prog)s v{__version__}")
-    arg_parser.add_argument("-L", "--log", help="Verbose output",
-                            choices=("DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"),
-                            default="WARNING")
-    arg_parser.add_argument("-o", "--output", help="File to write output, default: screen",
-                            default=None)
-    arg_parser.add_argument("-f", "--out-format", help="Output format", choices=SUPPORTED_FORMATS,
-                            default="json")
+    arg_parser.add_argument(
+        "-L",
+        "--log",
+        help="Verbose output",
+        choices=("DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"),
+        default="WARNING",
+    )
+    arg_parser.add_argument(
+        "-o",
+        "--output",
+        help="File to write output, default: screen",
+        default=None,
+    )
+    arg_parser.add_argument(
+        "-f",
+        "--out-format",
+        help="Output format",
+        choices=SUPPORTED_FORMATS,
+        default="json",
+    )
 
-    arg_parser.add_argument("-t", "--testing", action="store_true",
-                            help="Set testing mode to produce flat outputs")
-    arg_parser.add_argument("-s", "--single-file", action="store_true",
-                            help=(
-                                "Legacy format: doesn't return dict{file: data} for single files, "
-                                "instead returning data. Still returns dict for multiple files."
-                            ))
+    arg_parser.add_argument(
+        "-t",
+        "--testing",
+        action="store_true",
+        help="Set testing mode to produce flat outputs",
+    )
+    arg_parser.add_argument(
+        "-s",
+        "--single-file",
+        action="store_true",
+        help=(
+            "Legacy format: doesn't return dict{file: data} for single files, "
+            "instead returning data. Still returns dict for multiple files."
+        ),
+    )
 
-    arg_parser.add_argument("-A", "--inc-all", action="store_true",
-                            help="Extract all available information")
+    arg_parser.add_argument(
+        "-A",
+        "--inc-all",
+        action="store_true",
+        help="Extract all available information",
+    )
 
     for output_name in ALL_NAMES:
-        arg_parser.add_argument(f"--inc-{output_name}", action="store_true",
-                                help=f"Extract .{output_name} information")
+        arg_parser.add_argument(
+            f"--inc-{output_name}",
+            action="store_true",
+            help=f"Extract .{output_name} information",
+        )
 
     for output_name in ALL_NAMES:
-        arg_parser.add_argument(f"--{output_name}", nargs="*",
-                                help=f"Extract from {output_name.upper()} as .{output_name} type",
-                                default=[])
+        arg_parser.add_argument(
+            f"--{output_name}",
+            nargs="*",
+            help=f"Extract from {output_name.upper()} as .{output_name} type",
+            default=[],
+        )
 
     return arg_parser
 
 
-def parse_args(to_parse: Sequence[str] = ()) -> argparse.Namespace:
+def parse_args(
+    to_parse: Sequence[str] = (),
+    *,
+    raw_args: Sequence[str] | None = None,
+) -> argparse.Namespace:
     """
     Parse all arguments and add those caught by flags.
 
@@ -73,6 +109,8 @@ def parse_args(to_parse: Sequence[str] = ()) -> argparse.Namespace:
     ----------
     to_parse
         Arguments to handle in this call.
+    raw_args
+        Sequence of args as passed to CLI.
 
     Returns
     -------
@@ -83,7 +121,7 @@ def parse_args(to_parse: Sequence[str] = ()) -> argparse.Namespace:
     --------
     parse_args()
     """
-    args = get_parser().parse_args()
+    args = get_parser().parse_args(raw_args)
 
     parse_all = args.inc_all or not any(getattr(args, f"inc_{typ}") for typ in ALL_NAMES)
 
@@ -107,8 +145,8 @@ def parse_args(to_parse: Sequence[str] = ()) -> argparse.Namespace:
                 if getattr(args, f"inc_{typ}") and trial.is_file():
                     getattr(args, typ).append(str(trial))
 
-            if args.inc_err and (err_files := seed.parent.glob(f"{seed}.*.err")):
-                args.err.extend(map(str, err_files))
+            if args.inc_err:
+                args.err.extend(map(str, seed.parent.glob(f"{seed.name}.*.err")))
 
     return args
 
